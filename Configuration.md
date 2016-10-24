@@ -1,1 +1,0 @@
-Configure the plugin in your build script.
