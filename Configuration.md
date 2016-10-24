@@ -1,1 +1,1 @@
-# Configuration
+More details are coming soon!
