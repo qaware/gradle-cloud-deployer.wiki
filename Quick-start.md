@@ -1,4 +1,3 @@
-# Quick start
 This quick start demonstrates the usage of the Gradle-Cloud-Deployer plugin.
 
 ## 1. Apply the plugin
