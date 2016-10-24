@@ -1,1 +1,1 @@
-More details are coming soon!
+Configure the plugin in your build script.
