@@ -29,5 +29,5 @@ A SSLExtension defines the following properties:
 | String
 | FALSE
 | -
-| Your custom ssl certificate.
+| A custom ssl certificate which will be trusted.
 |===
