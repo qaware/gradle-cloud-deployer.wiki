@@ -1,4 +1,4 @@
-The plugin supports different deployment strategies for every environment.
+This page describes the different strategies.
 
 == Strategy types
 The following strategy types exist.
