@@ -2,6 +2,7 @@ The plugin supports different deployment strategies for every environment.
 
 == Strategy types
 The following strategy types exist.
+
 - `UPDATE`
 - `REPLACE`
 - `RESET`
