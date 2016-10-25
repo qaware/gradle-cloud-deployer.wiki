@@ -19,15 +19,15 @@ A SSLExtension defines the following properties:
 |===
 | Property name | Type | Required | Default value | Description
 
-| `trustAll`
-| boolean
-| FALSE
-| false
-| Indicates whether to trust all certificates.
-
 | `certificate`
 | String
 | FALSE
 | -
 | A custom ssl certificate which will be trusted.
+
+| `trustAll`
+| boolean
+| FALSE
+| false
+| Indicates whether to trust all certificates. Overrides `certificate` if both properties are specified.
 |===
