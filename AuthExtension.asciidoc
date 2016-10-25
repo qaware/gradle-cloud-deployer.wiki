@@ -65,7 +65,7 @@ ____
 | openId
 | File
 | TokenInitializer
-| Reads the OpenId Connect Id token from the specified file, uses it to retrieve a DC/OS authentication token and uses that for authentication. To retrieve it, open `https://<public-master-ip>/login?redirect_uri=urn:ietf:wg:oauth:2.0:oob`.
+| Reads the OpenId Connect Id token from the specified file, uses it to retrieve a DC/OS authentication token and uses that for authentication. To retrieve your OpenId Connect Id token, open `https://<public-master-ip>/login?redirect_uri=urn:ietf:wg:oauth:2.0:oob`.
 
 | dcosAuthToken
 | void
