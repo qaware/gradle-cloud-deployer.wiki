@@ -5,7 +5,7 @@ To create an AuthExtension use the following closure:
 
 [cols="1a,1a,3a"]
 |===
-| Method name | Returns | Description
+| Closure name | Returns | Description
 
 | auth
 | AuthExtension
@@ -39,4 +39,35 @@ An AuthExtension defines the following properties:
 |===
 
 == TokenInitializer
-A TokenInitializer can be used to add a token to the request headers in the `Authorization` field. The following types of such initializers exist:
+A TokenInitializer can be used to add a token to the request headers in the `Authorization` field. Use the following methods to create a TokenInitializer:
+
+[cols="1a,1a,3a"]
+|===
+| Method name | Parameter | Returns | Description
+
+| defaultToken
+| File
+| AuthExtension
+| Uses the token in the specified file.
+|===
+
+For *DC/OS* special TokenInitializers exist.
+
+[cols="1a,1a,3a"]
+|===
+| Method name | Parameter | Returns | Description
+
+| openId
+| File
+| AuthExtension
+| Reads the specOpenId Connect Id token.
+
+| dcosAuthToken
+| AuthExtension
+| Creates an AuthExtension.
+
+| defaultToken
+| File
+| AuthExtension
+| Creates an AuthExtension.
+|===
