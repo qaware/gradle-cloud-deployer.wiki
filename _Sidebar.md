@@ -6,5 +6,6 @@
     - [TokenInitializer](https://github.com/qaware/gradle-cloud-deployer/wiki/TokenInitializer)
   - [SSLExtension](https://github.com/qaware/gradle-cloud-deployer/wiki/SSLExtension)
   - [Configuration files](https://github.com/qaware/gradle-cloud-deployer/wiki/Configuration-Files)
+  - [Strategies](https://github.com/qaware/gradle-cloud-deployer/wiki/Strategies)
 - [Usage](https://github.com/qaware/gradle-cloud-deployer/wiki/Usage)
 
