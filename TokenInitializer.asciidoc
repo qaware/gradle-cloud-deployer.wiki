@@ -14,7 +14,7 @@ Use the following method to create a default TokenInitializer:
 |===
 
 == DC/OS initializer
-For *DC/OS* special TokenInitializers exist. To get more info about the different types of tokens DC/OS uses, click https://stackoverflow.com/questions/39546227/dc-os-authentication-vs-api-token[here].
+For DC/OS special TokenInitializers exist. To get more info about the different types of tokens DC/OS uses, click https://stackoverflow.com/questions/39546227/dc-os-authentication-vs-api-token[here].
 
 ____
 *ATTENTION*: The lifetime of the DC/OS tokens is limited. So far there is no possibility to automatically refresh them. 
