@@ -31,13 +31,19 @@ Not every strategy is supported for every orchestrator. See the following table 
 
 === Kubernetes
 
-[cols="1a,3a"]
+[cols="1a,1a,3a"]
 |===
-| Orchestrator | Supported
+| Strategy | Supported | Description
 
-| `marathon`
-| Creates an EnvironmentExtension for Marathon.
+| `UPDATE`
+| Yes
+| ...
 
-| `kubernetes`
-| Creates an EnvironmentExtension for Kubernetes.
+| `REPLACE`
+| Yes
+| ...
+
+| `RESET`
+| No
+| Not supported.
 |===
