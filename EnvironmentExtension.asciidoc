@@ -7,11 +7,11 @@ To create an EnvironmentExtension use the following closures:
 |===
 | Closure name | Returns | Description
 
-| marathon
+| `marathon`
 | EnvironmentExtension
 | Creates an EnvironmentExtension for Marathon.
 
-| kubernetes
+| `kubernetes`
 | EnvironmentExtension
 | Creates an EnvironmentExtension for Kubernetes.
 |===
