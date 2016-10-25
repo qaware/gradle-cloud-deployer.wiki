@@ -57,6 +57,7 @@ deployer {
         id = "kubernetes-zwitscher"
         baseUrl = "https://your-address.com"
         strategy = "UPDATE"
+        namespace = "test"
         auth {
             username = "admin"
             password = "s3cr3t"
