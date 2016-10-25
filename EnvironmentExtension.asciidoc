@@ -57,7 +57,7 @@ An EnvironmentExtension defines the following properties:
 | AuthExtension
 | FALSE
 | -
-| Defines the auth options.
+| Defines the authenticatio options.
 |===
 
 == Special properties
