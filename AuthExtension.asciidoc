@@ -1,7 +1,7 @@
 This page describes how to create and configure an AuthExtension.
 
 == Creation
-To create an AuthExtension use the following method:
+To create an AuthExtension use the following closure:
 
 [cols="1a,1a,3a"]
 |===
