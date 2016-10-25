@@ -1,6 +1,7 @@
 The plugin supports different deployment strategies for every environment.
 
 == Strategy types
+The following strategy types exist.
 
 [cols="1a,3a"]
 |===
