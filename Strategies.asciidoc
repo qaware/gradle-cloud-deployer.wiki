@@ -2,17 +2,9 @@ The plugin supports different deployment strategies for every environment.
 
 == Strategy types
 The following strategy types exist.
-
-[cols="1a,3a"]
-|===
-| Strategy name | Description
-
-| `REPLACE`
-| Replaces every resource in the configuration file.
-
-| `UPDATE`
-| Updates every resource in the configuration file.
-|===
+- `UPDATE`
+- `REPLACE`
+- `RESET`
 
 == Strategies and orchestrator concepts
 Not every strategy supports every orchestrator or orchestrator concept.
