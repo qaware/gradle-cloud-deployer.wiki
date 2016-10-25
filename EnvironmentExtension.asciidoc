@@ -64,7 +64,7 @@ An EnvironmentExtension defines the following properties:
 Depending on the environment type some special properties exist.
 
 === Kubernetes
-A EnvironmentExtension for *Kubernetes* defines the following additional properties.
+A EnvironmentExtension for *Kubernetes* defines the following additional property.
 
 [cols="1a,1a,1a,1a,3a"]
 |===
