@@ -1,7 +1,7 @@
-This page describes how to create and configure an AuthenticationExtension.
+This page describes how to create and configure an AuthExtension.
 
 == Creation
-To create an AuthenticationExtension use the following method:
+To create an AuthExtension use the following method:
 
 [cols="1a,1a,3a"]
 |===
@@ -9,51 +9,33 @@ To create an AuthenticationExtension use the following method:
 
 | auth
 | AuthExtension
-| Creates an AuthenticationExtension.
+| Creates an AuthExtension.
 |===
 
 == Properties
-An EnvironmentExtension defines the following properties:
+An AuthExtension defines the following properties:
 
 [cols="1a,1a,1a,1a,3a"]
 |===
 | Property name | Type | Required | Default value | Description
 
-| `id`
-| String
-| TRUE
-| -
-| The id of the environment.
-
-| `baseUrl`
-| String
-| TRUE
-| -
-| The base url of the environment.
-
-| `strategy`
+| `username`
 | String
 | FALSE
-| "REPLACE"
-| The strategy which is used for deployment/deletion.
-
-| `files`
-| List<File>
-| TRUE
 | -
-| The list of configuration files that is used for deployment/deletion.
+| The username for this environment. If a password is specified, both are added to the request headers in the `Authorization` field using BasicAuth.
 
-| `ssl`
-| SSLExtension
+| `password`
+| String
 | FALSE
 | -
-| Defines the ssl options.
+| The password for this environment. If a username is specified, both are added to the request headers in the `Authorization` field using BasicAuth.
 
-| `auth`
-| AuthExtension
+| `token`
+| TokenInitializer
 | FALSE
 | -
-| Defines the authenticatio options.
+| The token for this environment. It will be added to the request headers in the `Authorization` field.
 |===
 
 == Special properties
