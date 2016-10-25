@@ -7,5 +7,36 @@ The following strategy types exist.
 - `REPLACE`
 - `RESET`
 
-== Strategies and orchestrator concepts
-Not every strategy supports every orchestrator or orchestrator concept.
+== Strategies and orchestrators
+Not every strategy is supported for every orchestrator. See the following table for more details:
+
+=== Marathon
+
+[cols="1a,1a,3a"]
+|===
+| Strategy | Supported | Description
+
+| `UPDATE`
+|
+| Yes
+
+| `REPLACE`
+go
+| Yes
+
+| `RESET`
+| No
+|===
+
+=== Kubernetes
+
+[cols="1a,3a"]
+|===
+| Orchestrator | Supported
+
+| `marathon`
+| Creates an EnvironmentExtension for Marathon.
+
+| `kubernetes`
+| Creates an EnvironmentExtension for Kubernetes.
+|===
