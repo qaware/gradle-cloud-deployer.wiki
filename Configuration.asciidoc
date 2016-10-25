@@ -21,6 +21,7 @@ The extension hierarchy looks like this
 
 ----
 EnvironmentExtension
+|
 |___AuthExtension
 |    |___TokenInitializer
 |
