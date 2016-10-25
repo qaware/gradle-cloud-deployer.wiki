@@ -15,3 +15,12 @@ deployer {
     }
 }
 ----
+
+== Extension hierarchy
+The extension hierarchy looks like this
+
+----
+EnvironmentExtension
+|___ AuthenticationExtension
+|___ SSLExtension 
+----
