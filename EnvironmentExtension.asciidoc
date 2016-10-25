@@ -1,6 +1,6 @@
 This page describes how to create and configure an EnvironmentExtension.
 
-== EnvironmentExtension creation
+== Creation
 To create an EnvironmentExtension use the following methods:
 
 [cols="1a,1a,3a"]
@@ -16,7 +16,7 @@ To create an EnvironmentExtension use the following methods:
 | Creates an EnvironmentExtension for Kubernetes.
 |===
 
-== EnvironmentExtension properties
+== Properties
 An EnvironmentExtension defines the following properties:
 
 [cols="1a,1a,1a,1a,3a"]
@@ -60,7 +60,7 @@ An EnvironmentExtension defines the following properties:
 | Defines the auth options.
 |===
 
-== EnvironmentExtension special properties
+== Special properties
 Depending on the environment type some special properties exist.
 
 === Kubernetes
