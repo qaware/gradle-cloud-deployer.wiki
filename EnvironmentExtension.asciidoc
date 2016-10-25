@@ -1,11 +1,11 @@
 This page describes how to create and configure an EnvironmentExtension.
 
 == Creation
-To create an EnvironmentExtension use the following methods:
+To create an EnvironmentExtension use the following closures:
 
 [cols="1a,1a,3a"]
 |===
-| Method name | Returns | Description
+| Closure name | Returns | Description
 
 | marathon
 | EnvironmentExtension
