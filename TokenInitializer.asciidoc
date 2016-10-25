@@ -1,0 +1,39 @@
+A TokenInitializer can be used to add a token to the request headers in the `Authorization` field. 
+
+== Default initializer
+Use the following method to create a default TokenInitializer:
+
+[cols="1a,1a,1a,3a"]
+|===
+| Method name | Parameters | Returns | Description
+
+| `defaultToken`
+| File
+| TokenInitializer
+| Uses the token in the specified file.
+|===
+
+== DC/OS initializer
+For *DC/OS* special TokenInitializers exist. To get more info about the different types of tokens DC/OS uses, click https://stackoverflow.com/questions/39546227/dc-os-authentication-vs-api-token[here].
+
+____
+*ATTENTION*: The lifetime of the DC/OS tokens is limited. So far there is no possibility to automatically refresh them. 
+Remember to do this manually!
+____
+
+Use the following methods to create special DC/OS TokenInitializers:
+
+[cols="1a,1a,1a,3a"]
+|===
+| Method name | Parameter | Returns | Description
+
+| `openId`
+| File
+| TokenInitializer
+| Reads the OpenId Connect Id token from the specified file, uses it to retrieve a DC/OS authentication token and uses that for authentication. To retrieve your OpenId Connect Id token, open `https://<public-master-ip>/login?redirect_uri=urn:ietf:wg:oauth:2.0:oob`.
+
+| `dcosAuthToken`
+| void
+| TokenInitializer
+| Reads the DC/OS authentication token from the DC/OS CLI config (`~/.dcos/dcos.toml`).
+|===
