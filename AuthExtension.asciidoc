@@ -54,8 +54,8 @@ A TokenInitializer can be used to add a token to the request headers in the `Aut
 For *DC/OS* special TokenInitializers exist. To get more info about the different types of tokens DC/OS offers, click https://stackoverflow.com/questions/39546227/dc-os-authentication-vs-api-token[here].
 
 ____
-*ATTENTION*: The lifetime of the DC/OS tokens is limited. So far there is no possibility to automatically refresh it. 
-Remember to refresh them!
+*ATTENTION*: The lifetime of the DC/OS tokens is limited. So far there is no possibility to automatically refresh them. 
+Remember to do this manually!
 ____
 
 [cols="1a,1a,1a,3a"]
