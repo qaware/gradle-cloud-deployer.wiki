@@ -7,7 +7,7 @@ To create an AuthExtension use the following closure:
 |===
 | Closure name | Returns | Description
 
-| auth
+| `auth`
 | AuthExtension
 | Creates an AuthExtension.
 |===
@@ -41,33 +41,30 @@ An AuthExtension defines the following properties:
 == TokenInitializer
 A TokenInitializer can be used to add a token to the request headers in the `Authorization` field. Use the following methods to create a TokenInitializer:
 
-[cols="1a,1a,3a"]
+[cols="1a,1a,1a,3a"]
 |===
-| Method name | Parameter | Returns | Description
+| Method name | Parameters | Returns | Description
 
 | defaultToken
 | File
-| AuthExtension
+| TokenInitializer
 | Uses the token in the specified file.
 |===
 
-For *DC/OS* special TokenInitializers exist.
 
-[cols="1a,1a,3a"]
+For *DC/OS* special TokenInitializers exist. To get more info about the different types of tokens DC/OS offers, click https://stackoverflow.com/questions/39546227/dc-os-authentication-vs-api-token[here].
+
+[cols="1a,1a,1a,3a"]
 |===
 | Method name | Parameter | Returns | Description
 
 | openId
 | File
-| AuthExtension
-| Reads the specOpenId Connect Id token.
+| TokenInitializer
+| Reads the OpenId Connect Id token from the specified file, uses it to retrieve a DC/OS authentication token and uses that for authentication. To retrieve it, open `https://<public-master-ip>/login?redirect_uri=urn:ietf:wg:oauth:2.0:oob`.
 
 | dcosAuthToken
-| AuthExtension
-| Creates an AuthExtension.
-
-| defaultToken
-| File
-| AuthExtension
-| Creates an AuthExtension.
+| void
+| TokenInitializer
+| Reads the DC/OS authentication token from the DC/OS CLI config (`~/.dcos/dcos.toml`).
 |===
