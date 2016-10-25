@@ -1,4 +1,4 @@
-This page and it's subpages describe how to configure the plugin within the build script.
+This page and it's subpages describe how to configure the plugin within your build script.
 
 == Overview
 The plugin accepts a collection of EnvironmentExtensions in the `deployer` closure.
