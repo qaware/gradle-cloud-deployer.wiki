@@ -37,19 +37,3 @@ An AuthExtension defines the following properties:
 | -
 | The token for this environment. It will be added to the request headers in the `Authorization` field.
 |===
-
-== Special properties
-Depending on the environment type some special properties exist.
-
-=== Kubernetes
-A EnvironmentExtension for *Kubernetes* defines the following additional property.
-
-[cols="1a,1a,1a,1a,3a"]
-|===
-| Property name | Type | Required | Default value | Description
-
-| `namespace`
-| String
-| TRUE
-| -
-| The Kubernetes namespace which is used for deployment. 
