@@ -17,15 +17,16 @@ Not every strategy is supported for every orchestrator. See the following table 
 | Strategy | Supported | Description
 
 | `UPDATE`
-|
 | Yes
+| ...
 
 | `REPLACE`
-go
 | Yes
+| ...
 
 | `RESET`
 | No
+| Not supported.
 |===
 
 === Kubernetes
