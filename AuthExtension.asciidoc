@@ -37,3 +37,6 @@ An AuthExtension defines the following properties:
 | -
 | The token for this environment. It will be added to the request headers in the `Authorization` field.
 |===
+
+== TokenInitializer
+A TokenInitializer can be used to add a token to the request headers in the `Authorization` field. The following types of such initializers exist:
