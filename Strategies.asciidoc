@@ -44,6 +44,6 @@ Not every strategy is supported for every orchestrator. See the following table 
 | ...
 
 | `RESET`
-| No
-| Not supported.
+| Yes
+| ...
 |===
