@@ -21,6 +21,8 @@ The extension hierarchy looks like this
 
 ----
 EnvironmentExtension
-|___ AuthenticationExtension
-|___ SSLExtension 
+|___AuthExtension
+|    |___TokenInitializer
+|
+|___SSLExtension 
 ----
