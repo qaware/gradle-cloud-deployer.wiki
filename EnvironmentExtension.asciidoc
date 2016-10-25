@@ -48,16 +48,16 @@ An EnvironmentExtension defines the following properties:
 | The list of configuration files that is used for deployment/deletion.
 
 | `ssl`
-| SSLExtension
+| https://github.com/qaware/gradle-cloud-deployer/wiki/SSLExtension[SSLExtension]
 | FALSE
 | -
 | Defines the ssl options.
 
 | `auth`
-| AuthExtension
+| https://github.com/qaware/gradle-cloud-deployer/wiki/AuthExtension[AuthExtension]
 | FALSE
 | -
-| Defines the authenticatio options.
+| Defines the authentication options.
 |===
 
 == Special properties
