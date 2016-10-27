@@ -45,5 +45,5 @@ Not every strategy is supported for every orchestrator. See the following tables
 
 | `RESET`
 | Yes
-| If the namespace specified in the EnvironmentExtension exists in the cloud, it will be deleted (including all resources it contains). Afterwards the namespace will be recreated and all resources within your configuration file are deployed. If the namespace doesn't exist in the cloud, it will be created.
+| If the namespace specified in the EnvironmentExtension exists in the cloud, it will be deleted (including all resources it contains). Afterwards the namespace will be recreated and all resources within your configuration file are deployed. If the namespace doesn't exist in the cloud, it will be created and all resources within your configuration file are deployed.
 |===
