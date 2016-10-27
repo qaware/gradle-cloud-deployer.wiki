@@ -18,3 +18,20 @@ Depending on the cloud orchestrator different configuration file types are suppo
 == Deployment order
 
 The configuration files are deployed in the same order they are specified.
+
+=== Example
+
+Imagine the following build script:
+
+build.gradle
+[source,groovy]
+----
+deployer {
+  marathon {
+    ...
+    files: [file("one.json"), file("two.json")]
+  }
+}
+----
+
+First the resources in `one.json` would be deployed and then the resources in `two.json`.
