@@ -42,7 +42,7 @@ An EnvironmentExtension defines the following properties:
 | The strategy which is used for deployment/deletion. See https://github.com/qaware/gradle-cloud-deployer/wiki/Strategies[Strategies] for details.
 
 | `files`
-| List<File>
+| File[]
 | TRUE
 | -
 | The list of configuration files that is used for deployment/deletion. See https://github.com/qaware/gradle-cloud-deployer/wiki/Configuration-Files[configuration files] for details.
