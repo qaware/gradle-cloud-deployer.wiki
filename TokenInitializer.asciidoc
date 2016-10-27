@@ -30,10 +30,10 @@ Use the following methods to create special DC/OS TokenInitializers:
 | `openId`
 | File
 | TokenInitializer
-| Reads the OpenId Connect Id token from the specified file, uses it to retrieve a DC/OS authentication token and uses that for authentication. To retrieve your OpenId Connect Id token, open `https://<public-master-ip>/login?redirect_uri=urn:ietf:wg:oauth:2.0:oob`.
+| Reads the OpenId Connect Id token from the specified file, uses it to retrieve a DC/OS authentication token and uses that for authentication. To retrieve your OpenId Connect Id token open `https://<public-master-ip>/login?redirect_uri=urn:ietf:wg:oauth:2.0:oob` in your browser.
 
 | `dcosAuthToken`
 | void
 | TokenInitializer
-| Reads the DC/OS authentication token from the DC/OS CLI config (`~/.dcos/dcos.toml`).
+| Reads the DC/OS authentication token from the DC/OS CLI config (`~/.dcos/dcos.toml`). https://dcos.io/docs/1.8/administration/id-and-access-mgt/auth-api/[Here] you can find out, how to retrieve your DC/OS authentication token.
 |===
