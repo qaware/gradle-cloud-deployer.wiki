@@ -1,4 +1,8 @@
-More details coming soon!
+This page describes how to use the plugin, after you configured your environments as specified in https://github.com/qaware/gradle-cloud-deployer/wiki/Configuration[Configuration].
+
+== Tasks
+
+The following table contains all available tasks:
 
 [cols="1a,1a,1a,1a,3a"]
 |===
@@ -19,6 +23,7 @@ More details coming soon!
 | `deleteAll`
 | -
 | DeleteAllTask
+| -
 | Deletes all environments defined in your build script.
 
 | `delete`
