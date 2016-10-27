@@ -1,0 +1,29 @@
+More details coming soon!
+
+[cols="1a,1a,1a,1a,3a"]
+|===
+| Task name | Depends on | Type | Parameters | Description
+
+| `deployAll`
+| -
+| DeployAllTask
+| -
+| Deploys all environments defined in your build script.
+
+| `deploy`
+| -
+| DeployTask
+| `environmentId`
+| Deploys the environment with the specified id (`environmentId`).
+
+| `deleteAll`
+| -
+| DeleteAllTask
+| Deletes all environments defined in your build script.
+
+| `delete`
+| -
+| DeleteTask
+| `environmentId`
+| Deletes the environment with the specified id (`environmentId`).
+|===
