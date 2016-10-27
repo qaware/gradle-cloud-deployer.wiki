@@ -1,0 +1,16 @@
+This page contains details about the configuration files.
+
+== Supported file types
+
+Depending on the cloud orchestrator different configuration file types are supported. See the following table for more details:
+
+[cols="1a,3a"]
+|===
+| Orchestrator | Supported file types
+
+| Marathon
+| json
+
+| Kubernetes
+| json, yml
+|===
