@@ -14,3 +14,7 @@ Depending on the cloud orchestrator different configuration file types are suppo
 | Kubernetes
 | json, yml
 |===
+
+== Deployment order
+
+The configuration files are deployed in the same order they are specified.
