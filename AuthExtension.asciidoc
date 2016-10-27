@@ -37,3 +37,8 @@ An AuthExtension defines the following properties:
 | -
 | The token for this environment. It will be added to the request headers in the `Authorization` field.
 |===
+
+____
+Tip: If you don't want to specify your username and password directly in your build script, use the 
+https://github.com/seu-as-code/seu-as-code.plugins/tree/master/seuac-credentials-plugin[SEU-as-code Credentials Plugin]!
+____
