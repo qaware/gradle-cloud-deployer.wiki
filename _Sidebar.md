@@ -1,5 +1,6 @@
 - Home
 - [Quick start](https://github.com/qaware/gradle-cloud-deployer/wiki/Quick-start)
+- [Workflow](https://github.com/qaware/gradle-cloud-deployer/wiki/Workflow)
 - [Configuration](https://github.com/qaware/gradle-cloud-deployer/wiki/Configuration)
   - [EnvironmentExtension](https://github.com/qaware/gradle-cloud-deployer/wiki/EnvironmentExtension)
   - [AuthExtension](https://github.com/qaware/gradle-cloud-deployer/wiki/AuthExtension)
