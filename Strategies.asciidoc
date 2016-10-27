@@ -1,4 +1,4 @@
-This page describes the different strategies.
+This page describes the different strategies the plugin offers.
 
 == Strategy types
 The following strategy types exist.
@@ -8,7 +8,7 @@ The following strategy types exist.
 - `RESET`
 
 == Strategies and orchestrators
-Not every strategy is supported for every orchestrator. See the following table for more details:
+Not every strategy is supported for every orchestrator. See the following tables for more details:
 
 === Marathon
 
@@ -18,7 +18,7 @@ Not every strategy is supported for every orchestrator. See the following table 
 
 | `UPDATE`
 | Yes
-| ...
+| Every resource in your configuration file will be created, if it doesn't exist in the cloud already. If it already exists in the cloud, it will be updated according to your configuration file using Marathon's default update mechanism. All existing resources in the cloud, which are not mentioned in your configuration file stay untouched.
 
 | `REPLACE`
 | Yes
