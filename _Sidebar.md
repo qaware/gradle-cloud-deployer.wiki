@@ -1,3 +1,4 @@
+![Gradle-Cloud-Deployer](https://github.com/qaware/gradle-cloud-deployer/blob/master/wiki/logo.png?raw=true)
 - Home
 - [Quick start](https://github.com/qaware/gradle-cloud-deployer/wiki/Quick-start)
 - [Workflow](https://github.com/qaware/gradle-cloud-deployer/wiki/Workflow)
