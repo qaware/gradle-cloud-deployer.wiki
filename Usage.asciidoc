@@ -35,4 +35,9 @@ The following table contains all available tasks:
 
 == Logging
 
-Use -i or --info when calling one of the tasks to get more logging output.
+Use `-i` or `--info` when calling one of the tasks to get more logging output.
+
+[source,groovy]
+----
+gradle deployAll -i
+----
