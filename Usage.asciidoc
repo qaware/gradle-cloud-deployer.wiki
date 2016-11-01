@@ -32,3 +32,7 @@ The following table contains all available tasks:
 | `environmentId`
 | Deletes the environment with the specified id (`environmentId`).
 |===
+
+== Logging
+
+Use -i or --info when calling one of the tasks to get more logging output.
