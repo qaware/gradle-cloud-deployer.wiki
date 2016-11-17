@@ -37,7 +37,9 @@ Not every strategy is supported for every orchestrator. See the following tables
 
 | `UPDATE`
 | Yes
-| Every resource in your configuration file will be created, if it doesn't exist in the cloud already. If it already exists in the cloud, it will be updated according to your configuration file using the default Kubernetes update mechanism. All existing resources in the cloud, which are not mentioned in your configuration file stay untouched.
+| Every resource in your configuration file will be created, if it doesn't exist in the cloud already. If it already exists in the cloud, it will be updated according to your configuration file using the default Kubernetes update mechanism. All existing resources in the cloud, which are not mentioned in your configuration file stay untouched. 
+
+*ATTENTION*: This strategy is *not supported* for *ReplicationControllers* and *Pods* (use *Deployments instead*)!
 
 | `REPLACE`
 | Yes
