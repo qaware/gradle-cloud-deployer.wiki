@@ -23,7 +23,7 @@ A SSLExtension defines the following properties:
 | File
 | FALSE
 | -
-| A custom ssl certificate which will be trusted.
+| A custom ssl certificate file which will be trusted.
 
 | `trustAll`
 | boolean
