@@ -1,7 +1,7 @@
 This page and it's subpages describe how to configure the plugin within your build script.
 
 == Overview
-The plugin accepts a collection of https://github.com/qaware/gradle-cloud-deployer/wiki/EnvironmentExtension[EnvironmentExtensions] in the `deployer` closure.
+The plugin accepts a list of https://github.com/qaware/gradle-cloud-deployer/wiki/EnvironmentExtension[EnvironmentExtensions] in the `deployer` closure.
 
 .build.gradle
 [source,groovy]
