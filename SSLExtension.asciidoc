@@ -20,7 +20,7 @@ A SSLExtension defines the following properties:
 | Property name | Type | Required | Default value | Description
 
 | `certificate`
-| String
+| File
 | FALSE
 | -
 | A custom ssl certificate which will be trusted.
